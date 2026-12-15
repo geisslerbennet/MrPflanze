@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "voidclient",
+  "version": "${version}",
+  "name": "VoidClient",
+  "description": "Modular client-side utility and visual mod with switchable profiles.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.voidclient.VoidClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
